@@ -1,54 +1,54 @@
+# 👋 Hello, I'm Mohammed H. Al-Ahdal
 
-# 👋 Hello, I'm Mohammed H. Al-Ahdal  
-
-🎓 **Computer Science Student** | 🔐 **Cybersecurity Enthusiast** | 💻 **IT Support & Systems Administrator**  
-📍 Alor Setar, Kedah, Malaysia  
-💬 Focused on **Network Security**, **Threat Detection**, **System Administration**, and **Technical Support**
-
----
-
-## 🌟 About Me  
-
-I’m a **Computer Science student** majoring in **Cybersecurity**, with a strong foundation in **IT support, and network troubleshooting**.  
-My passion lies in **protecting digital assets**, **resolving complex technical issues**, and **building secure, reliable systems**.  
-
-I enjoy learning through **CTF challenges**, **hands-on labs**, and **real-world problem-solving**.  
-Currently, I’m developing my expertise in **SOC operations**, peneration testing **incident response**,network security and **cloud security**.  
-
-💡 I aim to combine my technical and analytical skills to make a positive impact in cybersecurity and IT infrastructure.  
+🎓 **Computer Science Student** | 🛍️ **E-Commerce & Digital Marketing Specialist** | 💻 **Web Developer**  
+📍 Kuala Lumpur, Malaysia  
+💬 Focused on **E-Commerce Operations,Digital marketing , Web Automation, and Full-Stack Development**
 
 ---
 
-## 🧠 Technical Skills  
+### 🌟 About Me
 
-### 🛡️ Cybersecurity & Network Security
-- Network defense, vulnerability assessment, threat analysis, and incident response  
-- Intrusion detection, SIEM, firewalls, cryptography, and risk management  
-- Familiar with security compliance frameworks (ISO 27001, NIST)  
+I am a **Computer Science** student combining a strong technical background in web development, database management, and web automation with hands-on experience in **E-Commerce and Digital Marketing**.
 
-### 🧰 IT Support & Systems Administration
-- Troubleshooting hardware/software issues and network connectivity problems  
-- System administration, user management (Active Directory), remote access, and ticketing systems  
-- Automation using **Bash** and **Python** scripting  
-- Providing customer support based on **ITIL best practices**
+- 🎓 Graduating with a **Bachelor of Computer Science (Hons)** (CGPA: 3.38, Dean's List).
+- 🛒 Practical experience in **Shopify, Shopee, and TikTok Shop** store management, catalog architecture, and product listing optimization.
+- ⚡ Skilled in writing **Python automation scripts** for data updates, API integration, and web scraping.
+- 🏆 **1st Runner-Up** in AIU CTF Hackathon & Google Certified in Digital Marketing & E-Commerce.
 
-### 💻 Programming & Development
-- **Languages:** Python, Java, SQL, HTML, CSS, JavaScript  
-- **Use Cases:** Scripting, automation, data handling, and web configuration
+---
 
-### ⚙️ Tools & Platforms
-- **Security Tools:** Wireshark, Nmap, Splunk, Burp Suite, Metasploit, Nessus, OpenVAS, OWASP ZAP  
-- **IT Tools:** VirtualBox, Jira, Zendesk, Google Workspace, VS Code  
-- **Version Control:** Git & GitHub  
+### 🧠 Technical Skills
 
-### ☁️ Cloud & Virtualization
-- Hands-on experience with **Google Cloud Platform (GCP) 
-- Knowledge of cloud security, virtualization, and infrastructure fundamentals  
+#### 🛍️ E-Commerce & Digital Marketing
+- **Platforms:** Shopify Admin, Shopee Seller Centre, TikTok Shop, WordPress
+- **Marketing & SEO:** On-Page SEO, Conversion Funnel Analysis, Product Copywriting, Multi-Channel Listing.
+- **Catalog Operations:** Data Entry, SKU Metadata Management, Promotional Campaign Setup.
 
-### 🤝 Soft Skills
-- Analytical thinking, problem-solving, teamwork, communication  
-- Time management, independent learning, and technical documentation  
+#### 💻 Programming & Web Development
+- **Languages:** Python, JavaScript, SQL, HTML5, CSS3, Bash.
+- **Frameworks & Automation:** Flask, Node.js, Selenium WebDriver, RESTful APIs.
+- **Databases:** MySQL, Schema Mapping, Bulk Data Processing.
 
+#### ☁️ Tools & Platforms
+- **Cloud & Virtualization:** Google Cloud Platform (GCP Foundations), VirtualBox.
+- **IT & Productivity Tools:** Git & GitHub, VS Code, Google Workspace, Microsoft Excel/Sheet.
 
-> 💬 *“Security starts with awareness — and grows through continuous learning.”* 🔐
+---
 
+### 🏆 Key Awards & Certifications
+
+- **Google Digital Marketing & E-Commerce Professional Certificate** (*Google / Coursera*).
+- **Shopify Store Management & Development** (*Shopify Academy*).
+- **Google Cloud Computing Foundations Certificate** (*Google Cloud*).
+- **CTF Competition 1st Runner-Up** (*Albukhary International University - RM 1,000 Prize*).
+- **Dean's List Academic Excellence Award** (*Albukhary International University*).
+
+---
+
+### 📫 Connect With Me
+
+- ✉️ **Email:** mohammed.h.a.alahdal@gmail.com
+- 💼 **LinkedIn:** [mohammed-h-al-ahdal-5a8b97363](https://www.linkedin.com/in/mohammed-h-al-ahdal-5a8b97363/)
+- 🌐 **Location:** Kuala Lumpur, Malaysia.
+
+> *"Bridging technical engineering with data-driven digital growth."*
