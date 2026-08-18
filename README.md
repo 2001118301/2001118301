@@ -1,6 +1,6 @@
 # 👋 Hello, I'm Mohammed H. Al-Ahdal
 
-🎓 **Computer Science Student**| IT Technecan & **Web Developer** |E-Commerce & Digital Marketing Specialist.
+🎓 **Computer Science Student**| IT Technician & **Web Developer** |E-Commerce & Digital Marketing Specialist.
 📍 Kuala Lumpur, Malaysia  
 💬 Focused on **IT & Web Development , E-Commerce Operations,Digital marketing , Web Automation.
 ---
