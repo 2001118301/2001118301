@@ -7,7 +7,7 @@
 
 I am a **Computer Science** student combining a strong technical background in web development, database management, and web automation with hands-on experience in **E-Commerce and Digital Marketing**.
 
-- 🎓 Graduating with a **Bachelor of Computer Science (Hons)** (CGPA: 3.38, Dean's List).
+- 🎓 Graduating with a **Bachelor of Computer Science (Hons)** (CGPA: 3.42 , Dean's List).
 - 🛒 Practical experience in **Shopify, Shopee, and TikTok Shop** store management, catalog architecture, and product listing optimization.
 - ⚡ Skilled in writing **Python automation scripts** for data updates, API integration, and web scraping.
 - 🏆 **1st Runner-Up** in AIU CTF Hackathon & Google Certified in Digital Marketing & E-Commerce.
